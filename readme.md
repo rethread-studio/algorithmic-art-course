@@ -1,13 +1,13 @@
 # IFT 6256 :art algorithmique et logiciel libre
 
-Ce cours a lieu le lundi de 15h30 à 17h30, et le mercredi de 15h30 à 17h30 au pavillon Claire-McNicoll salle z-337. Les intentions du cours sont exprimées [ici](plan-cours.md)
+Ce cours a lieu le lundi de 15h30 à 17h30, et le jeudi de 14h30 à 16h30. Les intentions du cours sont exprimées [ici](plan-cours.md)
 
-Chaque étudiant doit effectuer, présenter, partager, contribuer 5 exercices
-- une oeuvre algorithmique à partir de [genuary 2025](https://genuary.art/prompts#jan9)
-- une oeuvre algorithmique à partir d'un algorithme existant
-- une oeuvre algorithmique à partir de données
-- une présentation d'un article de recherche
-- une oeuvre algorithmique pour le vernissage
+Chaque étudiant doit effectuer, présenter, partager, contribuer:
+- contribution#1: une oeuvre algorithmique qui recrée une oeuvre historique
+- contribution#2: une oeuvre algorithmique à partir d'un algorithme existant
+- contribution#3: une oeuvre algorithmique à partir de données
+- contribution#4: une présentation d'un article de recherche
+- contribution#5: une oeuvre algorithmique pour le vernissage
 
 Chaque exercice sera présenté en cours rendu sous la forme d'un lien vers un repo open source. Toutes les oeuvres doivent utiliser des technologies open source.
 
