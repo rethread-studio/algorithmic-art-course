@@ -19,3 +19,27 @@
 [Open Concept](https://killedbyapixel.github.io/fxhashArchive/#/token/open-concept) (Lisa Orth, 2022)
 
 [ram2/6](https://www.verostko.com/algorists/images/zajec-ram-2-6-1989w.jpg) (Edward Zajec, 1969)
+
+[Bora III](https://www.wikiart.org/en/victor-vasarely/bora-iii-1964) (Victor Vasarely, 1964)
+
+[Instabilité](https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Julio_Le_Parc_Instability_1959199.width-540.format-webp.webp) (Julio Le Parc, 1959)
+
+[field of 32 parts in 4 colors](https://buffaloakg.org/sites/default/files/styles/fixed_height_medium/public/artwork/K1968_009_o2.jpg?itok=hsf5aI1d) (Max Bill, 1965)
+
+[sin titulo](https://www.artsy.net/artwork/eduardo-mac-entyre-sin-titulo-2) (Eduardo Mac Entyre, 1973)
+
+
+
+
+
+
+
+[googloplex](https://image.tmdb.org/t/p/w1920/xed9DillYAgxVSkKxHspeXslTPH.jpg) (Lillian Schwartz, 1972)
+
+
+
+
+
+[Random Distribution of 40,000 Squares Using the Odd and Even Numbers of a Telephone Directory, 50% Blue, 50% Red](https://www.moma.org/collection/works/105479) (François Morellet, 1960)
+
+[séquences quantitatives](http://www.julioleparc.org/images/sur011.jpg) (Julio Le Parc, 1959 - 1991)
