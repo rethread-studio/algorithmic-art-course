@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.5.0/p5.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.5.11/addons/p5.dom.min.js"></script>
+    <script src="https://unpkg.com/p5.js-svg@1.5.1"></script>
+
+    <style>
+      body {
+        padding: 0;
+        margin: 0;
+        background-color: black;
+      }
+    </style>
+  </head>
+
+  <body>
+    <script>
+
+let w, h
+var rightmargin, leftmargin, topmargin, bottommargin, actualwidth, actualheight
+var cnv
+let xoff = 0.0
+let xinc = 0.01
+
+
+function setup() {
+    w = 800
+    h = 800
+    rightmargin = 758
+    leftmargin = 42
+    topmargin = 42
+    bottommargin = 758
+    actualwidth = rightmargin - leftmargin
+    actualheight = bottommargin - topmargin
+    getpng()
+    colorMode(HSB, 360, 100, 100, 250);
+    strokeCap(SQUARE)
+    angleMode(DEGREES);
+    noFill()
+}
+
+
+function getpng() {
+    cnv = createCanvas(w, h).mousePressed(savepng);
+    var x = (windowWidth - w) / 2;
+    var y = (windowHeight - h) / 2;
+    cnv.position(x, y);
+}
+
+function savepng() {
+    save("vignette.png");
+}
+
+function draw(){
+    background(0,0,0)
+    strokeWeight(7)
+    stroke(0, 0, 100)
+    chiharu()
+    noLoop()
+}
+
+/** 
+ * tribute to chiharu shiota
+ * grid with randomly chosen resolution; central points of the cells are saved, shuffled and connected with a single continuous lines
+*/
+function chiharu() {
+    let res = Math.floor(random(3, 17))
+    let step = actualwidth / res
+    let x, y, cx, cy, anchors, horizon
+    anchors = []
+    push()
+    translate(leftmargin, topmargin)
+    random() < 0.5 ? horizon = true : horizon = false
+    for (let i = 0; i < res; i++) {
+        if (horizon) {
+            y = i * step
+            cy = y + step / 2
+        }
+        else {
+            x = i * step
+            cx = x + step / 2
+        }
+        for (let j = 0; j < res; j++) {
+            if (horizon) {
+                x = j * step
+                cx = x + step / 2
+            }
+            else {
+                y = j * step
+                cy = y + step / 2
+            }
+            anchors.push(createVector(cx, cy))
+        }
+    }
+    // shuffle the points. rate controls the amount of shuffling, pass multiple times to account for the small variations of noise
+    let randanchors = anchors
+    let rate = Math.floor(random(3, 11)) * randanchors.length
+    for (var i = rate; i > 0; i--) {
+        var j = Math.floor(noise(xoff) * (randanchors.length)); xoff += xinc
+        var k = Math.floor(noise(xoff) * (randanchors.length)); xoff += xinc
+        var temp = randanchors[k];
+        randanchors[k] = randanchors[j];
+        randanchors[j] = temp;
+    }
+    // connect points with a single red line
+    let hu=0
+    beginShape()
+    for (let i = 0; i < anchors.length; i++) {
+        stroke(hu,100,100)
+        vertex(randanchors[i].x, randanchors[i].y)
+        hu++
+    }
+    endShape()
+    pop()
+}
+
+
+    </script>
+  </body>
+</html>
