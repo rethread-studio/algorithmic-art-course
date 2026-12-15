@@ -28,7 +28,7 @@
 
 [sin titulo](https://www.artsy.net/artwork/eduardo-mac-entyre-sin-titulo-2) (Eduardo Mac Entyre, 1973)
 
-
+[variations](https://www.museumtv.art/wp-content/uploads/2025/06/variations.png) (Paul Klee, 1927)
 
 
 
