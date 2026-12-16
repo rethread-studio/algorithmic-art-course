@@ -29,17 +29,3 @@
 [sin titulo](https://www.artsy.net/artwork/eduardo-mac-entyre-sin-titulo-2) (Eduardo Mac Entyre, 1973)
 
 [variations](https://www.museumtv.art/wp-content/uploads/2025/06/variations.png) (Paul Klee, 1927)
-
-
-
-
-
-[googloplex](https://image.tmdb.org/t/p/w1920/xed9DillYAgxVSkKxHspeXslTPH.jpg) (Lillian Schwartz, 1972)
-
-
-
-
-
-[Random Distribution of 40,000 Squares Using the Odd and Even Numbers of a Telephone Directory, 50% Blue, 50% Red](https://www.moma.org/collection/works/105479) (François Morellet, 1960)
-
-[séquences quantitatives](http://www.julioleparc.org/images/sur011.jpg) (Julio Le Parc, 1959 - 1991)
